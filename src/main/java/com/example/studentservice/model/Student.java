@@ -23,6 +23,9 @@ public class Student {
   @NotBlank(message = "Course is Required")
   private String course;
 
+//  @NotBlank(message = "College is required")
+//  private String collage;
+
   @NotNull(message = "Grade is required")
   @DecimalMin(value = "1.0", message = "Grade must be at least 1.0")
   @DecimalMax(value = "5.0", message = "Grade must be at most 5.0")
